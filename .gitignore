@@ -2,6 +2,8 @@
 *.pem
 *.key
 *.ppk
+*.pub
+*oci_shh
 id_rsa*
 id_ed25519*
 oci_api_key*
@@ -17,7 +19,7 @@ __pycache__/
 *.pyc
 venv/
 .venv/
-
+key/
 # OS / editor
 .DS_Store
 Thumbs.db
