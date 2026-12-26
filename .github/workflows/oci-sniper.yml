@@ -2,8 +2,8 @@ name: OCI A1 Sniper
 
 on:
   schedule:
-    # Every 15 min, offset from the top of the hour (GitHub delays or drops more runs at :00).
-    - cron: "7,22,37,52 * * * *"
+    # Every 30 minutes, offset from the top of the hour.
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
