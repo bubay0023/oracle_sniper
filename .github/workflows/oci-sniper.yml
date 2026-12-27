@@ -1,9 +1,6 @@
 name: OCI A1 Sniper
 
 on:
-  schedule:
-    # Every 15 minutes, offset from the top of the hour.
-    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
